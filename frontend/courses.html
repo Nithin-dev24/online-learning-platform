@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LearnHub</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="dashboard.html">My Learning</a>
+    </nav>
+</header>
+
+<section class="course-page">
+    <div class="course-header">
+        <div>
+            <h1>Available Courses</h1>
+            <p>Select a learning path, explore the details, and enroll with one click.</p>
+        </div>
+        <div class="search-group">
+            <input type="text" id="searchInput" placeholder="Search courses...">
+            <select id="filterLevel">
+                <option value="all">All levels</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+            </select>
+        </div>
+    </div>
+    <div class="course-list" id="courseList"></div>
+
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/courses.js"></script>
+
+</body>
+</html>
